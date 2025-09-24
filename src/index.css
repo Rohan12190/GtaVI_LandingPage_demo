@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "price";
+    src: url(./pricedown.otf);
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    font-family: "price";
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+* {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
